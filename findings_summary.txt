@@ -1,0 +1,14 @@
+Task 1: Local Network Port Scan Summary
+Target Subnet: 192.168.1.0/24
+Command Used: nmap -sS 192.168.1.0/24 -oN scan_results.txt
+
+Open Ports Discovered:
+- 135/tcp (msrpc): Windows RPC service - restrict with firewall to trusted hosts.
+- 139/tcp (netbios-ssn): NetBIOS service - disable if unused and block at firewall.
+- 445/tcp (microsoft-ds): SMB file/network sharing - keep updated, use strong auth, restrict access.
+- 902/tcp (iss-realsecure) & 912/tcp (apex-mesh): Virtualization helper/daemon ports - verify need and restrict via firewall.
+- 3306/tcp (mysql) & 5432/tcp (postgresql): Databases - bind to localhost when local-only and use strong passwords.
+- 8000/tcp (http-alt) & 8089/tcp (unknown): Web/dev/management ports - stop unused servers, check versions with -sV, and restrict access.
+
+Risk and Mitigation:
+Open ports increase attack surface. Disable unneeded services, use firewall rules, bind local databases/dev servers to localhost, and keep software patched.

@@ -1,0 +1,125 @@
+# Nmap 7.993 scan initiated Thu Dec 10 16:11:16 2026 as: nmap -sS -oN C:\\Users\\mukes\\Documents\\nmap-task1\\scan_results.txt 192.168.1.0/24
+Nmap scan report for 192.168.1.1
+Host is up (0.0089s latency).
+Not shown: 995 closed tcp ports (reset)
+PORT    STATE    SERVICE
+22/tcp  filtered ssh
+23/tcp  filtered telnet
+53/tcp  open     domain
+80/tcp  open     http
+443/tcp open     https
+MAC Address: F8:0D:A9:F3:DB:40 (Zyxel Communications)
+
+Nmap scan report for 192.168.1.2
+Host is up (0.0068s latency).
+Not shown: 998 closed tcp ports (reset)
+PORT     STATE SERVICE
+443/tcp  open  https
+8800/tcp open  sunwebadmin
+MAC Address: 30:68:93:D6:A8:5B (TP-Link Systems)
+
+Nmap scan report for 192.168.1.4
+Host is up (0.0050s latency).
+Not shown: 997 closed tcp ports (reset)
+PORT     STATE SERVICE
+443/tcp  open  https
+8443/tcp open  https-alt
+8800/tcp open  sunwebadmin
+MAC Address: 98:25:4A:B5:00:57 (TP-Link Systems)
+
+Nmap scan report for 192.168.1.5
+Host is up (0.028s latency).
+Not shown: 996 closed tcp ports (reset)
+PORT     STATE SERVICE
+23/tcp   open  telnet
+843/tcp  open  unknown
+1300/tcp open  h323hostcallsc
+9876/tcp open  sd
+MAC Address: E8:65:D4:03:FE:6C (Tenda Technology,Ltd.Dongguan branch)
+
+Nmap scan report for 192.168.1.7
+Host is up (0.0048s latency).
+Not shown: 992 closed tcp ports (reset)
+PORT    STATE    SERVICE
+21/tcp  open     ftp
+22/tcp  open     ssh
+23/tcp  filtered telnet
+53/tcp  open     domain
+80/tcp  open     http
+139/tcp filtered netbios-ssn
+443/tcp open     https
+445/tcp filtered microsoft-ds
+MAC Address: 54:47:E8:10:F3:90 (Syrotech Networks.)
+
+Nmap scan report for 192.168.1.8
+Host is up (0.028s latency).
+All 1000 scanned ports on 192.168.1.8 are in ignored states.
+Not shown: 1000 closed tcp ports (reset)
+MAC Address: 92:97:6E:89:69:94 (Unknown)
+
+Nmap scan report for 192.168.1.14
+Host is up (0.0060s latency).
+Not shown: 998 closed tcp ports (reset)
+PORT     STATE SERVICE
+443/tcp  open  https
+8800/tcp open  sunwebadmin
+MAC Address: AC:15:A2:94:20:08 (TP-Link Systems)
+
+Nmap scan report for 192.168.1.15
+Host is up (0.0057s latency).
+Not shown: 998 closed tcp ports (reset)
+PORT     STATE SERVICE
+443/tcp  open  https
+8800/tcp open  sunwebadmin
+MAC Address: 20:23:51:D5:F9:71 (TP-Link Systems)
+
+Nmap scan report for 192.168.1.16
+Host is up (0.010s latency).
+All 1000 scanned ports on 192.168.1.16 are in ignored states.
+Not shown: 1000 closed tcp ports (reset)
+MAC Address: C2:F7:1D:EF:72:90 (Unknown)
+
+Nmap scan report for 192.168.1.21
+Host is up (0.0089s latency).
+All 1000 scanned ports on 192.168.1.21 are in ignored states.
+Not shown: 1000 closed tcp ports (reset)
+MAC Address: FA:DC:75:54:C0:61 (Unknown)
+
+Nmap scan report for 192.168.1.23
+Host is up (0.064s latency).
+All 1000 scanned ports on 192.168.1.23 are in ignored states.
+Not shown: 1000 filtered tcp ports (no-response)
+MAC Address: D8:C0:A6:3A:55:E7 (AzureWave Technology)
+
+Nmap scan report for 192.168.1.25
+Host is up (0.15s latency).
+All 1000 scanned ports on 192.168.1.25 are in ignored states.
+Not shown: 1000 closed tcp ports (reset)
+MAC Address: FA:1B:4C:34:8C:6A (Unknown)
+
+Nmap scan report for 192.168.1.28
+Host is up (0.010s latency).
+All 1000 scanned ports on 192.168.1.28 are in ignored states.
+Not shown: 1000 closed tcp ports (reset)
+MAC Address: B2:7E:7D:E4:F9:B1 (Unknown)
+
+Nmap scan report for 192.168.1.30
+Host is up (0.085s latency).
+All 1000 scanned ports on 192.168.1.30 are in ignored states.
+Not shown: 1000 closed tcp ports (reset)
+MAC Address: C2:EC:9B:21:98:C6 (Unknown)
+
+Nmap scan report for 192.168.1.29
+Host is up (0.00099s latency).
+Not shown: 992 closed tcp ports (reset)
+PORT     STATE SERVICE
+135/tcp  open  msrpc
+139/tcp  open  netbios-ssn
+445/tcp  open  microsoft-ds
+902/tcp  open  iss-realsecure
+912/tcp  open  apex-mesh
+3306/tcp open  mysql
+8000/tcp open  http-alt
+8089/tcp open  unknown
+
+# Nmap done at Thu Dec 10 16:12:22 2026 -- 256 IP addresses (15 hosts up) scanned in 65.90 seconds
